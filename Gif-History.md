@@ -1,4 +1,4 @@
-_Some screenshots of the project as it's evolved_
+_Some screenshots of the project as it has evolved_
 
 ![](https://cloud.githubusercontent.com/assets/12987958/16901911/9c873950-4c1e-11e6-8060-687ecb794b32.gif)
 
