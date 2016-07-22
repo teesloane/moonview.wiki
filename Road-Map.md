@@ -28,4 +28,4 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 
 - [x] allow for [tiled](http://subtlepatterns.com/) background images
 - [x] new images!
-- [ ] programatically change font colour based on darkness of background
+- [x] programatically change font colour based on darkness of background
