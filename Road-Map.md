@@ -28,7 +28,7 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [ ] More file formats
 - [ ] Preference Window 
   - [ ] Font size
-  - [ ] Logo header thing
+  - [x] Logo header thing
   - [ ] Text Editor Width
   - [ ] User Settings Persist to JSON 
 
