@@ -11,7 +11,6 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
   - [x] Font size
   - [ ] Editor Background color
   - [x] text editor Width
-  - [ ] auto save (+ toggleable, on by default?)
   - [ ] accessibility related font visibility
 - [ ] splash screen on startup / caching.
 - [ ] accept more file formats (.md, .rtf)
@@ -25,13 +24,11 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 ---
 
 # 0.05 Todo:
-- [ ] More file formats
 - [x] Preference Window 
   - [x] Font size
   - [x] Logo header thing
   - [x] Text Editor Width
   - [x] User Settings Persist to JSON 
-  - [ ] Autosave
 ---
 
 # 0.04 Todo:
