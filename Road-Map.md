@@ -7,11 +7,11 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 # Features 1.0
 - [x] basic menu (toggleable, shows currently selected asset)
 - [x] Volume control for music / field recordings?
+- [ ] users can upload their own assets.
 - [ ] User preferences window
   - [x] Font size
   - [ ] Editor Background color
   - [x] text editor Width
-  - [ ] accessibility related font visibility
 - [ ] splash screen on startup / caching.
 - [ ] accept more file formats (.md, .rtf)
 
@@ -22,6 +22,12 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [ ] Get ball rolling on branding / logo. 
 
 ---
+
+# 0.06 Todo:
+- [ ] Limit the amount of asset files in the ambient menu 
+  - important for eventually having user uploaded assets.
+- [ ] editor background in settings
+- [ ] accept more / save to more file types. 
 
 # 0.05 Todo:
 - [x] Preference Window 
