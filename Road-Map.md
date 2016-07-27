@@ -22,6 +22,10 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 
 ---
 
+#0.07 Todo:
+- [ ] Users can upload their own asset for each ambient category
+
+
 # 0.06 Todo:
 - [x] Limit the amount of asset files in the ambient menu 
   - important for eventually having user uploaded assets.
