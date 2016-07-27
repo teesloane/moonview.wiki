@@ -10,10 +10,9 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [ ] users can upload their own assets.
 - [ ] User preferences window
   - [x] Font size
-  - [ ] Editor Background color
   - [x] text editor Width
 - [ ] splash screen on startup / caching.
-- [ ] accept more file formats (.md, .rtf)
+- [ ] accept more file formats (.md (rtf seems borked))
 
 ## Prep 1.0 : 
 
@@ -26,7 +25,6 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 # 0.06 Todo:
 - [ ] Limit the amount of asset files in the ambient menu 
   - important for eventually having user uploaded assets.
-- [ ] editor background in settings
 - [x] accept more / save to more file types. 
 - [x] migrate to gulp
 
