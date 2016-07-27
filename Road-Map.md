@@ -27,7 +27,7 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [ ] Limit the amount of asset files in the ambient menu 
   - important for eventually having user uploaded assets.
 - [ ] editor background in settings
-- [ ] accept more / save to more file types. 
+- [x] accept more / save to more file types. 
 - [x] migrate to gulp
 
 # 0.05 Todo:
