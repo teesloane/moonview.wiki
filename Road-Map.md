@@ -16,9 +16,8 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 ## Prep 1.0 : 
 
 - [ ] Write music
-- [ ] Collect all field recordings
+- [x] Collect field recordings
 - [ ] Get ball rolling on branding / logo. 
-- [ ] write tests
 
 ---
 
