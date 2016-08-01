@@ -19,6 +19,13 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [x] Collect field recordings
 - [ ] Get ball rolling on branding / logo. 
 
+## Post 1.0:
+- [ ] Write Tests
+- [ ] Switch to ES6 instead of weird-node-browser-require thing going on.
+- [ ] Interface for user uploading their own media assets
+- [ ] More + Better fonts
+- [ ] More + better backgrounds
+
 ---
 
 #0.07 Todo:
