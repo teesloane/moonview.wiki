@@ -13,18 +13,11 @@ _Moonview is a minimal text application geared towards writers (of any kind) who
 - [ ] splash screen on startup / caching.
 - [x] accept more file formats (.md (rtf seems borked))
 
-## Prep 1.0 : 
+# Prep 0.8 : 
 
-- [ ] Write music
+- [x] Write music
 - [x] Collect field recordings
-- [ ] Get ball rolling on branding / logo. 
-
-## Post 1.0:
-- [ ] Write Tests
-- [ ] Switch to ES6 instead of weird-node-browser-require thing going on.
-- [ ] Interface for user uploading their own media assets
-- [ ] More + Better fonts
-- [ ] More + better backgrounds
+- [x] Get ball rolling on branding / logo. 
 
 ---
 
